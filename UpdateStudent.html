@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Update Student</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6dd5ed);
+    background-size:300% 300%;
+    animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:700px;
+    padding:35px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.container h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:30px;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.input-box{
+    flex:1;
+}
+
+.input-box label{
+    display:block;
+    color:white;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.input-box input,
+.input-box textarea,
+.input-box select{
+    width:100%;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.2);
+    color:white;
+    font-size:15px;
+}
+
+.input-box textarea{
+    resize:none;
+    height:90px;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#eee;
+}
+
+select option{
+    color:black;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+button{
+    width:31%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search{
+    background:#1E88E5;
+    color:white;
+}
+
+.search:hover{
+    background:#1565C0;
+}
+
+.update{
+    background:#00C853;
+    color:white;
+}
+
+.update:hover{
+    background:#00E676;
+}
+
+.reset{
+    background:#E53935;
+    color:white;
+}
+
+.reset:hover{
+    background:#EF5350;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✏️ Update Student Details</h1>
+
+<form action="UpdateStudent" method="post">
+
+<div class="row">
+
+<div class="input-box">
+<label>Student ID</label>
+<input type="number"
+name="studentId"
+placeholder="Enter Student ID"
+required>
+</div>
+
+<div class="input-box">
+<label>Student Name</label>
+<input type="text"
+name="studentName"
+placeholder="Enter Student Name">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Email</label>
+<input type="email"
+name="email"
+placeholder="Enter Email">
+</div>
+
+<div class="input-box">
+<label>Password</label>
+<input type="password"
+name="password"
+placeholder="Enter Password">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Gender</label>
+<select name="gender">
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="input-box">
+<label>Father Name</label>
+<input type="text"
+name="fatherName"
+placeholder="Enter Father Name">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Mother Name</label>
+<input type="text"
+name="motherName"
+placeholder="Enter Mother Name">
+</div>
+
+<div class="input-box">
+<label>Address</label>
+<textarea
+name="address"
+placeholder="Enter Address"></textarea>
+</div>
+
+</div>
+
+<div class="buttons">
+
+
+<button type="submit" class="update">
+✔ Update
+</button>
+
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>

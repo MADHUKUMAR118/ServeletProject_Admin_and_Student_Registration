@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6dd5ed);
+    overflow:hidden;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#ffffff55;
+    border-radius:50%;
+    top:-100px;
+    left:-100px;
+    filter:blur(20px);
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:#ffffff44;
+    border-radius:50%;
+    bottom:-80px;
+    right:-80px;
+    filter:blur(25px);
+}
+
+.container{
+    position:relative;
+    width:480px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 8px 32px rgba(0,0,0,.25);
+    text-align:center;
+}
+
+.container h1{
+    color:white;
+    margin-bottom:30px;
+    font-size:30px;
+    letter-spacing:1px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+.menu button{
+    width:100%;
+    padding:15px;
+    font-size:17px;
+    border:none;
+    border-radius:12px;
+    background:rgba(255,255,255,0.20);
+    color:white;
+    cursor:pointer;
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.25);
+    transition:.4s;
+    font-weight:600;
+}
+
+.menu button:hover{
+    background:white;
+    color:#4a00e0;
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.footer{
+    margin-top:25px;
+    color:white;
+    opacity:.8;
+    font-size:14px;
+}
+
+@media(max-width:550px){
+
+.container{
+    width:90%;
+    padding:30px 20px;
+}
+
+.container h1{
+    font-size:24px;
+}
+
+.menu button{
+    font-size:15px;
+    padding:13px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h1>Login Successful!</h1>
+<h1>-----🏠HOME----</h1>
+
+<div class="menu">
+
+<a href="AdminRegistration.html">
+<button>👨‍💼 Admin Creation</button>
+</a>
+
+<a href="StudentRegistration.html">
+<button>📝 Student Registration</button>
+</a>
+
+<a href="Search.html">
+<button>✏️ Update Student</button>
+</a>
+
+<a href="DeleteStudent.html">
+<button>🗑️ Delete Student</button>
+</a>
+
+<a href="StudentByIdt.html">
+<button>🔍 Select Student By ID</button>
+</a>
+
+<a href="AllStudents">
+<button>📋 View All Students</button>
+</a>
+
+</div>
+
+<div class="footer">
+    Java Servlet • JDBC • MySQL
+</div>
+
+</div>
+
+</body>
+</html>
