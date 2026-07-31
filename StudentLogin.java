@@ -41,9 +41,9 @@ public class StudentLogin extends HttpServlet {
 			                	    writer.println("<h1 style='color:green;'>LOGIN SUCCESSFUL</h1>");
 			                	    writer.println("<h2 style='color:blue;'>Welcome to Servlet!</h2>");
 
-			                	    writer.println("<a href='Home.html'>");
-			                	    writer.println("<button style='padding:10px 25px;font-size:18px;'>GO HOME</button>");
-			                	    writer.println("</a>");
+//			                	    writer.println("<a href='Home.html'>");
+//			                	    writer.println("<button style='padding:10px 25px;font-size:18px;'>GO HOME</button>");
+//			                	    writer.println("</a>");
 
 			                	    writer.println("</body>");
 			                	    writer.println("</html>");
