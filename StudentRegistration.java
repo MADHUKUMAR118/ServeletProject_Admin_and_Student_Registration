@@ -44,7 +44,19 @@ public class StudentRegistration extends HttpServlet {
 					                    pre.setString(8, address);
 					                   int row =pre.executeUpdate();
 					                   if(row>0) {
-					                	   response.sendRedirect("StudentLogin.html");
+					                	   writer.println("<html>");
+					                	    writer.println("<head><title>registration</title></head>");
+					                	    writer.println("<body style='text-align:center;font-family:Arial;margin-top:100px;'>");
+
+					                	    writer.println("<h1 style='color:green;'>REGISTRATION SUCCESSFUL</h1>");
+//					                	    writer.println("<h2 style='color:blue;'>Welcome to Servlet!</h2>");
+
+					                	    writer.println("<a href='Home.html'>");
+					                	    writer.println("<button style='padding:10px 25px;font-size:18px;'>GO HOME</button>");
+					                	    writer.println("</a>");
+
+					                	    writer.println("</body>");
+					                	    writer.println("</html>");
 					                   }
 					                   else {
 					                	   response.sendRedirect("StudentRegistration.html");
